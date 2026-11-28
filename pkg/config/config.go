@@ -5,8 +5,9 @@ import (
 	"log"
 	"net"
 
-	"github.com/kradalby/metallb-neighbour-helper/pkg/provider"
 	yaml "gopkg.in/yaml.v2"
+
+	"github.com/kradalby/metallb-neighbour-helper/pkg/provider"
 )
 
 // Proto holds the protocol we are speaking.

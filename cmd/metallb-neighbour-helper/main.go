@@ -7,14 +7,15 @@ import (
 	"os"
 
 	"github.com/gobuffalo/envy"
-	"github.com/kradalby/metallb-neighbour-helper/pkg/config"
-	"github.com/kradalby/metallb-neighbour-helper/pkg/kube"
-	metallbConfig "github.com/kradalby/metallb-neighbour-helper/pkg/metallbconfig"
-	"github.com/kradalby/metallb-neighbour-helper/pkg/provider"
 	corev1 "k8s.io/api/core/v1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/apimachinery/pkg/watch"
 	utilnode "k8s.io/kubernetes/pkg/util/node"
+
+	"github.com/kradalby/metallb-neighbour-helper/pkg/config"
+	"github.com/kradalby/metallb-neighbour-helper/pkg/kube"
+	metallbConfig "github.com/kradalby/metallb-neighbour-helper/pkg/metallbconfig"
+	"github.com/kradalby/metallb-neighbour-helper/pkg/provider"
 )
 
 // var PRODUCTION = "production"
