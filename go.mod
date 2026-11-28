@@ -1,6 +1,6 @@
 module github.com/kradalby/metallb-neighbour-helper
 
-go 1.23
+go 1.27.4
 
 require (
 	github.com/gobuffalo/envy v1.9.0
